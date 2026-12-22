@@ -1,5 +1,12 @@
 # A/B Test Analysis and Experiment Design
 
+> **TL;DR for a product team**
+> - **Criteo ad incrementality (13.98M real users): SHIP.** Conversion +59% relative, but only +0.115 percentage points absolute, so whether it pays depends on cost per impression. Both metrics survive Benjamini-Hochberg correction; SRM check passes.
+> - **Fintech onboarding redesign (simulated, planted effect): SHIP WITH CAUTION.** Account funding +7.2% (95% CI +1.5% to +13.0%). Significant, but the lower bound sits below the 5% threshold agreed before the test, a judgement call recorded explicitly.
+> - Sample size fixed **before** the test (6% MDE, 80% power), and the guardrail metric (support tickets) was unchanged.
+
+[![tests](https://github.com/VyomaKotak/ab-test-experimentation/actions/workflows/tests.yml/badge.svg)](https://github.com/VyomaKotak/ab-test-experimentation/actions/workflows/tests.yml)
+
 An end to end experimentation case study covering the full lifecycle of an online
 controlled experiment: design, power analysis, sanity checking, inference, multiple
 testing correction, and a recommendation a product team could act on.
